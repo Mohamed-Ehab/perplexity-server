@@ -1,0 +1,22 @@
+{
+  "name": "perplexity-activate",
+  "version": "1.0.0",
+  "description": "",
+  "main": "activate.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "dotenv": "^17.2.2",
+ "express": "^4.19.2",
+    "puppeteer": "^24.18.0",
+    "puppeteer-core": "^24.18.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "selenium-webdriver": "^4.35.0",
+"serverless-http": "^3.2.0",
+    "uuid": "^11.1.0"
+  }
+}
